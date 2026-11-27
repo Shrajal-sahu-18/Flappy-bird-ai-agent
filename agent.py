@@ -23,3 +23,4 @@ os.makedirs(RUNS_DIR,exist_ok = True)
 class Agent:
     def __init__(self,param_set):
         self.param_set = param_set
+        with open("parameters.yaml","r") as f:
