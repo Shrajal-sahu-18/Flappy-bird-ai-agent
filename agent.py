@@ -24,3 +24,4 @@ class Agent:
     def __init__(self,param_set):
         self.param_set = param_set
         with open("parameters.yaml","r") as f:
+            all_param_set = yaml.safe_load(f)
