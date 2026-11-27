@@ -17,3 +17,5 @@ elif torch.cuda.is_available():
     device = "cuda"
 else:
     device = "cpu"
+
+RUNS_DIR = "runs"
