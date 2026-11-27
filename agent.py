@@ -19,3 +19,4 @@ else:
     device = "cpu"
 
 RUNS_DIR = "runs"
+os.makedirs(RUNS_DIR,exist_ok = True)
