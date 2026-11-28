@@ -26,3 +26,4 @@ class Agent:
         with open("parameters.yaml","r") as f:
             all_param_set = yaml.safe_load(f)
             params = all_param_set[param_set]
+            self.alpha = params["alpha"]
