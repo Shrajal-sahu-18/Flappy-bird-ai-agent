@@ -27,3 +27,4 @@ class Agent:
             all_param_set = yaml.safe_load(f)
             params = all_param_set[param_set]
             self.alpha = params["alpha"]
+            self.epsilon_init = params["epsilon_init"]
