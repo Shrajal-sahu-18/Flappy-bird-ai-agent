@@ -29,3 +29,4 @@ class Agent:
             self.alpha = params["alpha"]
             self.epsilon_init = params["epsilon_init"]
             self.epsilon_min = params["epsilon_min"]
+            self.epsilon_decay = params["epsilon_decay"]
