@@ -25,3 +25,4 @@ class Agent:
         self.param_set = param_set
         with open("parameters.yaml","r") as f:
             all_param_set = yaml.safe_load(f)
+            params = all_param_set[param_set]
