@@ -26,13 +26,14 @@ class Agent:
         with open("parameters.yaml","r") as f:
             all_param_set = yaml.safe_load(f)
             params = all_param_set[param_set]
-            self.alpha = params["alpha"]
-            self.epsilon_init = params["epsilon_init"]
-            self.epsilon_min = params["epsilon_min"]
-            self.epsilon_decay = params["epsilon_decay"]
-            self.replay_memory_size = params["replay_memory_size"]
+        self.alpha = params["alpha"]
+        self.epsilon_init = params["epsilon_init"]
+        self.epsilon_min = params["epsilon_min"]
+        self.epsilon_decay = params["epsilon_decay"]
+        self.replay_memory_size = params["replay_memory_size"]
 
-            self.loss_fn = nn.MSELoss()
-            self.optimizer = None
-            self.LOG_FILE = os.path.join(RUNS_DIR, f"{self.param_set}.log")
-            self.MODEL_FILE = os.path.join(RUNS_DIR, f"{self.param_set}.pt")
+        self.loss_fn = nn.MSELoss()
+        self.optimizer = None
+        self.LOG_FILE = os.path.join(RUNS_DIR, f"{self.param_set}.log")
+        self.MODEL_FILE = os.path.join(RUNS_DIR, f"{self.param_set}.pt")
+    def run(self,is_trainning = True,render = False):
