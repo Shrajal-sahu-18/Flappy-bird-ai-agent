@@ -41,3 +41,5 @@ class Agent:
         num_states = env.observation_space.shape[0]
         num_actions = env.action_space.n
         policy_dqn = DQN(num_states,num_actions).to(device)
+
+        if is_trainning:
