@@ -33,3 +33,4 @@ class Agent:
             self.replay_memory_size = params["replay_memory_size"]
 
             self.loss_fn = nn.MSELoss()
+            self.optimizer = None
