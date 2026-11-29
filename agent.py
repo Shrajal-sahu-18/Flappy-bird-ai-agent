@@ -35,3 +35,4 @@ class Agent:
             self.loss_fn = nn.MSELoss()
             self.optimizer = None
             self.LOG_FILE = os.path.join(RUNS_DIR, f"{self.param_set}.log")
+            self.MODEL_FILE = os.path.join(RUNS_DIR, f"{self.param_set}.pt")
