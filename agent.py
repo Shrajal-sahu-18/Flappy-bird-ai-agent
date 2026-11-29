@@ -39,3 +39,4 @@ class Agent:
     def run(self,is_trainning = True,render = False):
         env = gym.make("FlappyBird-v0", render_mode="human" if render else None)
         num_states = env.observation_space.shape[0]
+        num_actions = env.action_space.n
