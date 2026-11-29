@@ -31,3 +31,5 @@ class Agent:
             self.epsilon_min = params["epsilon_min"]
             self.epsilon_decay = params["epsilon_decay"]
             self.replay_memory_size = params["replay_memory_size"]
+
+            self.loss_fn = nn.MSELoss()
