@@ -37,3 +37,4 @@ class Agent:
         self.LOG_FILE = os.path.join(RUNS_DIR, f"{self.param_set}.log")
         self.MODEL_FILE = os.path.join(RUNS_DIR, f"{self.param_set}.pt")
     def run(self,is_trainning = True,render = False):
+        env = gym.make("FlappyBird-v0", render_mode="human" if render else None)
