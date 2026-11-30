@@ -47,3 +47,5 @@ class Agent:
             epsilon = self.epsilon_init
             target_dqn = DQN(num_states,num_actions).to(device)
             target_dqn.load_state_dict(policy_dqn.state_dict())
+
+            steps = 0
