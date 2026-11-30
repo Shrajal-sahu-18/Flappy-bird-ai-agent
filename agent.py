@@ -49,3 +49,4 @@ class Agent:
             target_dqn.load_state_dict(policy_dqn.state_dict())
 
             steps = 0
+            self.optimizer = optim.Adam(policy_dqn.parameters(), lr = self.alpha)
