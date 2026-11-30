@@ -44,3 +44,4 @@ class Agent:
 
         if is_trainning:
             memory = ReplayMemory(self.replay_memory_size)
+            epsilon = self.epsilon_init
