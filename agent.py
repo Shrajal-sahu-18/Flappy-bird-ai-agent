@@ -45,3 +45,4 @@ class Agent:
         if is_trainning:
             memory = ReplayMemory(self.replay_memory_size)
             epsilon = self.epsilon_init
+            target_dqn = DQN(num_states,num_actions).to(device)
