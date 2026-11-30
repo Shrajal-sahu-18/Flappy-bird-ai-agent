@@ -52,3 +52,4 @@ class Agent:
             self.optimizer = optim.Adam(policy_dqn.parameters(), lr = self.alpha)
             best_reward = float("-inf")
         else:
+            policy_dqn.load_state_dict(torch.load(self.MODEL_FILE))
