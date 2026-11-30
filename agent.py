@@ -43,3 +43,4 @@ class Agent:
         policy_dqn = DQN(num_states,num_actions).to(device)
 
         if is_trainning:
+            memory = ReplayMemory(self.replay_memory_size)
