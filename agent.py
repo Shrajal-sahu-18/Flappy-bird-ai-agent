@@ -50,3 +50,4 @@ class Agent:
 
             steps = 0
             self.optimizer = optim.Adam(policy_dqn.parameters(), lr = self.alpha)
+            best_reward = float("-inf")
