@@ -61,3 +61,4 @@ class Agent:
             terminated = False
             while (not terminated and episode_reward < self.reward_threshold):
                 if is_trainning and random.random() < epsilon:
+                    action = env.action_space.sample()
