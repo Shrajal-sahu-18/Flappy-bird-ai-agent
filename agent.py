@@ -59,3 +59,4 @@ class Agent:
             state = torch.tensor(state,dtype = torch.float,device = device)
             episode_reward = 0
             terminated = False
+            while (not terminated and episode_reward < self.reward_threshold):
