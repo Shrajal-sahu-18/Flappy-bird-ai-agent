@@ -63,3 +63,4 @@ class Agent:
                 if is_trainning and random.random() < epsilon:
                     action = env.action_space.sample()
                     action = torch.tensor(action,dtype = torch.long, device = device)
+                else:
