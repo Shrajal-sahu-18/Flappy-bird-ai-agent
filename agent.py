@@ -60,3 +60,4 @@ class Agent:
             episode_reward = 0
             terminated = False
             while (not terminated and episode_reward < self.reward_threshold):
+                if is_trainning and random.random() < epsilon:
