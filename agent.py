@@ -54,3 +54,4 @@ class Agent:
         else:
             policy_dqn.load_state_dict(torch.load(self.MODEL_FILE))
             policy_dqn.eval()
+        for episode in itertools.count():
