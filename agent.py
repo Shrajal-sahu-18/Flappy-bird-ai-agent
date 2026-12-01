@@ -58,3 +58,4 @@ class Agent:
             state, _ = env.reset()
             state = torch.tensor(state,dtype = torch.float,device = device)
             episode_reward = 0
+            terminated = False
