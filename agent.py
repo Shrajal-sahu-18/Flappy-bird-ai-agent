@@ -56,3 +56,4 @@ class Agent:
             policy_dqn.eval()
         for episode in itertools.count():
             state, _ = env.reset()
+            state = torch.tensor(state,dtype = torch.float,device = device)
