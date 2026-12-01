@@ -57,3 +57,4 @@ class Agent:
         for episode in itertools.count():
             state, _ = env.reset()
             state = torch.tensor(state,dtype = torch.float,device = device)
+            episode_reward = 0
