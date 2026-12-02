@@ -65,3 +65,4 @@ class Agent:
                     action = torch.tensor(action,dtype = torch.long, device = device)
                 else:
                     with torch.no_grad():
+                        action = policy_dqn(state.unsqueeze(dim = 0)).squeeze().argmax()
