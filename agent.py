@@ -68,3 +68,4 @@ class Agent:
                         action = policy_dqn(state.unsqueeze(dim = 0)).squeeze().argmax()
                 next_state,reward,terminated, _, _ = env.step(action.item())
                 episode_reward += reward
+                reward = torch.tensor(reward,dtype = torch.float,device = device)
