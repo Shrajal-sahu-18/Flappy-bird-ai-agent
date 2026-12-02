@@ -64,3 +64,4 @@ class Agent:
                     action = env.action_space.sample()
                     action = torch.tensor(action,dtype = torch.long, device = device)
                 else:
+                    with torch.no_grad():
