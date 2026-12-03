@@ -75,3 +75,4 @@ class Agent:
 
                     steps += 1
                 state = next_state
+            print(f"episode ==>{episode +1} With Total_reward==>{episode_reward} & Epsilon ==>{epsilon}")
