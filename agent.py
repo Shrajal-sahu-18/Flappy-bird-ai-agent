@@ -74,3 +74,4 @@ class Agent:
                     memory.append((state,action,next_state,reward,terminated))
 
                     steps += 1
+                state = next_state
