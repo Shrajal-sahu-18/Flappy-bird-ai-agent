@@ -70,3 +70,4 @@ class Agent:
                 episode_reward += reward
                 reward = torch.tensor(reward,dtype = torch.float,device = device)
                 next_state = torch.tensor(next_state,dtype = torch.float,device = device)
+                if is_trainning:
