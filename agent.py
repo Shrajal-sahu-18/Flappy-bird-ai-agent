@@ -78,3 +78,5 @@ class Agent:
             print(f"episode ==>{episode +1} With Total_reward==>{episode_reward} & Epsilon ==>{epsilon}")
             if is_trainning:
                 epsilon = max(epsilon * self.epsilon_decay ,self.epsilon_min)
+
+                if episode_reward > best_reward:
