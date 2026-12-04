@@ -84,4 +84,5 @@ class Agent:
 
                     with open(self.LOG_FILE, "a") as f:
                         f.write(log_msg + "\n")
+                    torch.save(policy_dqn.state_dict(),self.MODEL_FILE)
 
