@@ -83,4 +83,5 @@ class Agent:
                     log_msg = f"best reward = {episode_reward} for episode =>{episode + 1}"
 
                     with open(self.LOG_FILE, "a") as f:
+                        f.write(log_msg + "\n")
 
