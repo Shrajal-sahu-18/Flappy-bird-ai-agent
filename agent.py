@@ -80,3 +80,5 @@ class Agent:
                 epsilon = max(epsilon * self.epsilon_decay ,self.epsilon_min)
 
                 if episode_reward > best_reward:
+                    log_msg = f"best reward = {episode_reward} for episode =>{episode + 1}"
+
