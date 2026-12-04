@@ -82,3 +82,5 @@ class Agent:
                 if episode_reward > best_reward:
                     log_msg = f"best reward = {episode_reward} for episode =>{episode + 1}"
 
+                    with open(self.LOG_FILE, "a") as f:
+
