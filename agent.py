@@ -90,5 +90,6 @@ class Agent:
                 mini_batch = memory.sample(self.mini_batch_size)
                 self.optimize(mini_batch,policy_dqn,target_dqn)
             if steps > self.network_sync_rate:
+                target_dqn.load_state_dict(policy_dqn.state_dict())
 
 
