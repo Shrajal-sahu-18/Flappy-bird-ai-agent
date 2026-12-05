@@ -89,5 +89,6 @@ class Agent:
             if is_trainning and len(memory) > self.mini_batch_size:
                 mini_batch = memory.sample(self.mini_batch_size)
                 self.optimize(mini_batch,policy_dqn,target_dqn)
+            if steps > self.network_sync_rate:
 
 
