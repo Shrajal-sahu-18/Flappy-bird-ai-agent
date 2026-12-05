@@ -86,4 +86,5 @@ class Agent:
                         f.write(log_msg + "\n")
                     torch.save(policy_dqn.state_dict(),self.MODEL_FILE)
                     best_reward = episode_reward
+            if is_trainning and len(memory) > self.mini_batch_size:
 
