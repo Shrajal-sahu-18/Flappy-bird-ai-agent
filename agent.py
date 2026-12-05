@@ -94,4 +94,5 @@ class Agent:
                 steps = 0
     def optimize(self,mini_batch,policy_dqn,target_dqn):
         states,actions,next_states,rewards,terminations = zip(*mini_batch)
+        states = torch.stack(states)
 
