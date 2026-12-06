@@ -105,3 +105,5 @@ class Agent:
 
             current_q = policy_dqn(states).gather(dim = 1, index = actions.unsqueeze(dim =1)).squeeze()
 
+            loss = self.loss_fn(current_q,target_q)
+
