@@ -103,3 +103,5 @@ class Agent:
         with torch.no_grad():
             target_q = rewards + (1 -terminations) * self.gamma * target_dqn(next_states).max(dim = 1)[0]
 
+            current_q = policy_dqn(states).gather(dim = 1, index = actions.unsqueeze(dim =1)).squeeze()
+
