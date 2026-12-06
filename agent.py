@@ -96,4 +96,5 @@ class Agent:
         states,actions,next_states,rewards,terminations = zip(*mini_batch)
         states = torch.stack(states)
         actions = torch.stack(actions)
+        next_states = torch.stack(next_states)
 
