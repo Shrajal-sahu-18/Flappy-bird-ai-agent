@@ -97,4 +97,5 @@ class Agent:
         states = torch.stack(states)
         actions = torch.stack(actions)
         next_states = torch.stack(next_states)
+        rewards = torch.stack(rewards)
 
