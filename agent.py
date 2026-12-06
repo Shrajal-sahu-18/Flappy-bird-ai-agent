@@ -101,4 +101,5 @@ class Agent:
         terminations = torch.tensor(terminations).float().to(device)
 
         with torch.no_grad():
+            target_q = rewards + (1 -terminations) * self.gamma * target_dqn(next_states).max(dim = 1)[0]
 
