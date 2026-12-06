@@ -100,3 +100,5 @@ class Agent:
         rewards = torch.stack(rewards)
         terminations = torch.tensor(terminations).float().to(device)
 
+        with torch.no_grad():
+
