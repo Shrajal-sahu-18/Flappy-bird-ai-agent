@@ -111,3 +111,4 @@ class Agent:
         self.optimizer.step()
 
 if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description = 'Train or test model.')
