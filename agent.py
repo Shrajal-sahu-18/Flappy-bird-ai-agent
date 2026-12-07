@@ -113,3 +113,4 @@ class Agent:
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description = 'Train or test model.')
     parser.add_argument('hyperparameters',help= '')
+    parser.add_argument('--train', help = 'Training mode',action = 'store_true')
