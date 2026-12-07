@@ -107,4 +107,5 @@ class Agent:
 
         loss = self.loss_fn(current_q,target_q)
         self.optimizer.zero_grad()
+        loss.backward()
 
