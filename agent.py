@@ -110,3 +110,4 @@ class Agent:
         loss.backward()
         self.optimizer.step()
 
+if __name__ == "__main__":
