@@ -112,3 +112,4 @@ class Agent:
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description = 'Train or test model.')
+    parser.add_argument('hyperparameters',help= '')
