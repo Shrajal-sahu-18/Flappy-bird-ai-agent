@@ -117,3 +117,5 @@ if __name__ == "__main__":
     args = parser.parse_args()
 
     dql = Agent(param_set = args.hyperparameters)
+
+    if args.train:
