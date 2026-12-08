@@ -119,3 +119,4 @@ if __name__ == "__main__":
     dql = Agent(param_set = args.hyperparameters)
 
     if args.train:
+        dql.run(is_trainning = True)
